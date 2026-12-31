@@ -1,5 +1,9 @@
 # Warhammer Survivors for PS Vita
 
+<a href="https://buymeacoffee.com/boruno"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="50"></a>
+
+**Support the project:** the port is free. If you enjoy it, you can [buy me a coffee](https://buymeacoffee.com/boruno). Donations are voluntary and for the work on the port; they buy no game files.
+
 An unofficial native PS Vita version of *Warhammer Survivors*, with both universes: Warhammer 40,000 and Age of Sigmar. It is not an emulator: the game was written anew in C for the Vita, by the rules and numbers of the PC version 2.1.6.
 
 ![Endgame with Yarrick](pictures/endgame-yarrick.png)
