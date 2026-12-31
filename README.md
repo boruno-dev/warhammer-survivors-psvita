@@ -81,4 +81,4 @@ The pictures were taken in the emulator Vita3K, not on a Vita. The menus use a s
 
 ## Rights
 
-Unofficial, made by a fan, not connected with or approved by the makers of the game. Warhammer and its characters, art and music belong to Games Workshop, Auroch Digital, Poncle and the others named in the game's credits. The VPK contains art and sound of the original.
+Unofficial, made by a fan, not connected with or approved by the makers of the game. Warhammer and its characters, art and music belong to Games Workshop, Auroch Digital, Poncle and the others named in the game's credits.
