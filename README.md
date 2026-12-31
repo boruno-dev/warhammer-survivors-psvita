@@ -8,7 +8,7 @@ An unofficial native PS Vita version of *Warhammer Survivors*, with both univers
 
 ![Endgame with Yarrick](pictures/endgame-yarrick.png)
 
-> **You need your own full copy of Warhammer Survivors, for PC or Android.** The game asks for one file from it at the first start and does not go on without it. The free demo's file is refused.
+> **You need your own full copy of Warhammer Survivors, for PC or Android.** The game asks for one file from it at the first start and does not go on without it. The free demo's file is refused. This one check covers both universes.
 
 ## Download
 
@@ -56,25 +56,30 @@ Weapons fire by themselves. Survive until the time limit of the mission.
 ## Pictures
 
 ### Menus
-| | |
+| Warhammer 40,000 | Age of Sigmar |
 |---|---|
-| ![Main menu](pictures/menu-main.png) | ![Choice of the universe](pictures/menu-universe.png) |
-| ![Heroes of Warhammer 40,000](pictures/menu-heroes-40k.png) | ![Heroes of Age of Sigmar](pictures/menu-heroes-sigmar.png) |
-| ![Missions](pictures/menu-missions.png) | ![Enhancements](pictures/menu-enhancements.png) |
-| ![Bestiarium](pictures/menu-bestiarium.png) | ![Bit Box](pictures/menu-bitbox.png) |
+| ![Main menu, 40,000](pictures/menu-main.png) | ![Main menu, Age of Sigmar](pictures/menu-main-sigmar.png) |
+| ![Heroes of 40,000](pictures/menu-heroes-40k.png) | ![Heroes of Age of Sigmar](pictures/menu-heroes-sigmar.png) |
+| ![Missions of 40,000](pictures/menu-missions.png) | ![Missions of Age of Sigmar](pictures/menu-missions-sigmar.png) |
+| ![Enhancements, 40,000](pictures/menu-enhancements.png) | ![Enhancements, Age of Sigmar](pictures/menu-enhancements-sigmar.png) |
+| ![Bestiarium, 40,000](pictures/menu-bestiarium.png) | ![Bestiarium, Age of Sigmar](pictures/menu-bestiarium-sigmar.png) |
+| ![Choice of the universe](pictures/menu-universe.png) | ![Bit Box, Age of Sigmar](pictures/menu-bitbox.png) |
 
 ### The first minutes
-| | |
+| Warhammer 40,000 | Age of Sigmar |
 |---|---|
-| ![Imperial Bastion](pictures/start-imperial-bastion.png) | ![Ork Stronghold](pictures/start-ork-stronghold.png) |
-| ![The Great Parch](pictures/start-great-parch.png) | ![Level up](pictures/levelup.png) |
+| ![Imperial Bastion](pictures/start-imperial-bastion.png) | ![The Great Parch](pictures/start-great-parch.png) |
+| ![Level up, 40,000](pictures/levelup.png) | ![Level up, Age of Sigmar](pictures/levelup-sigmar.png) |
+| ![Emperor's Tarot](pictures/tarot.png) | ![Celestial Arcana](pictures/arcana-sigmar.png) |
+
+![Ork Stronghold](pictures/start-ork-stronghold.png)
 
 ### Endgame
-| | |
+| Warhammer 40,000 | Age of Sigmar |
 |---|---|
-| ![Celestine](pictures/endgame-celestine.png) | ![Marneus Calgar](pictures/endgame-calgar.png) |
-| ![Gotrek Gurnisson](pictures/endgame-gotrek.png) | ![Neave Blacktalon](pictures/endgame-neave.png) |
-| ![Celestant Prime](pictures/endgame-celestant-prime.png) | ![Emperor's Tarot](pictures/tarot.png) |
+| ![Celestine](pictures/endgame-celestine.png) | ![Gotrek Gurnisson](pictures/endgame-gotrek.png) |
+| ![Marneus Calgar](pictures/endgame-calgar.png) | ![Neave Blacktalon](pictures/endgame-neave.png) |
+| ![Yarrick](pictures/endgame-yarrick.png) | ![Celestant Prime](pictures/endgame-celestant-prime.png) |
 
 The pictures were taken in the emulator Vita3K, not on a Vita. The menus use a save with everything unlocked, and the endgame scenes were set up in a test mode: level 70, six evolved weapons, two rescued heroes.
 
