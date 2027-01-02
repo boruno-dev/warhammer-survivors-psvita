@@ -2,9 +2,9 @@
 
 Versions of the PS Vita version of Warhammer Survivors. "As on PC" means as in the PC version 2.1.6. The Vita itself shows every version as 01.00.
 
-## 1.3 (test version) - 2 January 2027
+## 1.3 - 2 January 2027
 
-A long search for what still differed from the PC version. **Tested in the emulator Vita3K only, not yet on a real Vita.** 1.2 is the last version that was tested on one.
+A long search for what still differed from the PC version. Tested on a real Vita: 14 whole missions in a row without a fault, at 60 frames a second in the measured parts. The Warp and Necropolis were tested in the emulator only.
 
 ### Fixed
 - Big Mek's Shokk Attack Gun: its blast never burst, in any earlier version. It now flies in an arc, hurts an area for 3 seconds and brings 1 to 5 Gretchin.

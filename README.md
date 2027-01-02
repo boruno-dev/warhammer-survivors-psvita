@@ -12,15 +12,13 @@ An unofficial native PS Vita version of *Warhammer Survivors*, with both univers
 
 ## Download
 
-**[`WarhammerSurvivorsVita.vpk` in the Releases](../../releases/latest)** (version 1.2, 190 MB, tested on a real Vita)
-
-**[Version 1.3, test version](../../releases/tag/v1.3)** (232 MB): much closer to the PC version, but so far tested in an emulator only. It needs about 550 MB free during the installation.
+**[`WarhammerSurvivorsVita.vpk` in the Releases](../../releases/latest)** (version 1.3, 232 MB)
 
 What changed in each version: [CHANGELOG.md](CHANGELOG.md)
 
 ## How to install
 
-You need a PS Vita or PS TV with HENkaku or Enso, [VitaShell](https://github.com/TheOfficialFloW/VitaShell), and about 450 MB free on `ux0:` during the installation.
+You need a PS Vita or PS TV with HENkaku or Enso, [VitaShell](https://github.com/TheOfficialFloW/VitaShell), and about 550 MB free on `ux0:` during the installation.
 
 1. **Copy the VPK to the Vita.** Open VitaShell, press SELECT to start USB or FTP, and copy `WarhammerSurvivorsVita.vpk` anywhere on `ux0:`, for example `ux0:downloads/`.
 2. **Install it.** In VitaShell go to the file, press Cross and confirm. The VPK can be deleted afterwards.
@@ -90,7 +88,7 @@ The pictures were taken in the emulator Vita3K, not on a Vita. The menus use a s
 ## Good to know
 
 - Progress is saved in `ux0:data/WSURV/save.txt`. Keep a copy of it before you delete anything there.
-- Version 1.2, tested on a real Vita: about 60 frames a second in the measured parts. The menus are there after about 2 seconds and everything is loaded after about 15.
+- Tested on a real Vita: about 60 frames a second in the measured parts. The menus are there after about 2 seconds and everything is loaded after about 11.
 
 ## Rights
 
